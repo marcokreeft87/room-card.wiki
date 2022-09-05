@@ -1,3 +1,3 @@
 Pages
+* [Installation](Home)
 * [Configuration](Configuration)
-* [Icon](Icon)
