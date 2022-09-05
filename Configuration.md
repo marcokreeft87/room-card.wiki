@@ -8,8 +8,7 @@ This card produces an `room-card` and must therefore be configured as an entity 
 | hide_title        | bool          | `false`                             | Hide the title                                   |
 | name              | string/bool   | `friendly_name`                     | Override entity friendly name                    |
 | unit              | string/bool   | `unit_of_measurement`               | Override entity unit of measurement              |
-| icon              | string        | `icon`                              | Override entity icon or image                    |
-|                   | object        |                                     | Override the on or off state icon with state_on / state_off or _[Conditions](https://github.com/marcokreeft87/room-card/wiki/Icon#icon-conditions)_       |
+| _[icon](#icon)_              | string        | `icon`                              | Override entity icon or image                    |
 | show_icon         | bool          | `false`                             | Show the icon instead of the text based state    |
 | image             | string        |                                     | Show an image instead of icon                    |
 | toggle            | bool          | `false`                             | Display a toggle (if supported) instead of state |
@@ -104,6 +103,59 @@ or as an object with one or more of the options listed below.
 | value   | list/any | Hidden if value matches specified value or any value in a list  |
 | entity  | string   | Name of the entity the state will hide the entity in the card   |
 | state   | string   | State of the entity the state will hide the entity in the card  |
+
+### Icon
+
+| Name              | Type          | Default                             | Description                                      |
+| ----------------- | ------------- | ----------------------------------- | ------------------------------------------------ |
+| show_icon         | bool          | `false`                             | Show the icon instead of the text based state    |
+| icon              | string        | `icon`                              | Override entity icon or image                    |
+|                   | object        |                                     | Override the on or off state icon with state_on / state_off or _[Conditions](#icon-conditions)_       |
+
+### Icon conditions
+
+The `icon` can be customized based on conditions.
+
+| Name    | Type     | Description                                                     |
+| ------- | -------- | --------------------------------------------------------------- |
+| above   | any      | Use the given icon if the state or attribute above the specified value    |
+| below   | any      | Use the given icon if the state or attribute below the specified value    |
+| equals  | any      | Use the given icon if the value is equal to the specified value    |
+| value   | any      | Compare the value of the entity with this value  |
+| attribute   | string   | Use the value of this attribute to determine the above/below/equals equation  |
+| entity  | string   | Use the state or given attribute value of this entity to determine the above/below/equals equation |
+| styles           | object      |                             | Add custom CSS styles to the icon                   |
+
+For example:
+
+```yaml
+- entity: sensor.node_21_humidity
+  show_icon: true
+  icon:
+    conditions:
+      - icon: mdi:car
+        condition: above
+        value: 20
+      - icon: mdi:car-2-plus
+        condition: above
+        value: 30
+      - icon: mdi:car-3-plus
+        condition: below
+        value: 50
+      - icon: mdi:car-arrow-left
+        condition: equals
+        attribute: state
+        value: 35.6      
+      - icon: phu:lift-in-window-open1
+        condition: above
+        entity: sensor.bathroom1_window_sensor_tilt
+        value: 0
+      - condition: above
+        value: 70
+        styles:
+          color: green
+
+```
 
 ## Examples
 
