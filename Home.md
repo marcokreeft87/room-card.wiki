@@ -1,1 +1,1 @@
-Welcome to the room-card wiki!
+Show multiple entity states, attributes and icons in a single card in Home Assistant's Lovelace UI
