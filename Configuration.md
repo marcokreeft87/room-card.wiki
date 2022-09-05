@@ -1,0 +1,1 @@
+This card produces an room-card and must therefore be configured as an entity in an [entities](https://www.home-assistant.io/lovelace/entities/) card.
