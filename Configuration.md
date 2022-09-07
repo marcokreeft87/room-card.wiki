@@ -98,11 +98,10 @@ or as an object with one or more of the options listed below.
 
 | Name    | Type     | Description                                                     |
 | ------- | -------- | --------------------------------------------------------------- |
-| above   | number   | Hidden if entity _number_ value is above the specified value    |
-| below   | number   | Hidden if entity _number_ value is below the specified value    |
-| value   | list/any | Hidden if value matches specified value or any value in a list  |
-| entity  | string   | Name of the entity the state will hide the entity in the card   |
-| state   | string   | State of the entity the state will hide the entity in the card  |
+| condition | any      | Use the given icon if the state or attribute above/below/equals/not_equals the specified value    |
+| value   | any      | Compare the value of the entity with this value  |
+| attribute   | string   | Use the value of this attribute to determine the above/below/equals equation  |
+| entity  | string   | Use the state or given attribute value of this entity to determine the above/below/equals equation |
 
 ### Icon
 
@@ -118,9 +117,7 @@ The `icon` can be customized based on conditions.
 
 | Name    | Type     | Description                                                     |
 | ------- | -------- | --------------------------------------------------------------- |
-| above   | any      | Use the given icon if the state or attribute above the specified value    |
-| below   | any      | Use the given icon if the state or attribute below the specified value    |
-| equals  | any      | Use the given icon if the value is equal to the specified value    |
+| condition | any      | Use the given icon if the state or attribute above/below/equals/not_equals the specified value    |
 | value   | any      | Compare the value of the entity with this value  |
 | attribute   | string   | Use the value of this attribute to determine the above/below/equals equation  |
 | entity  | string   | Use the state or given attribute value of this entity to determine the above/below/equals equation |
