@@ -102,6 +102,35 @@ or as an object with one or more of the options listed below.
 | attribute   | string   | Use the value of this attribute to determine the above/below/equals equation  |
 | entity  | string   | Use the state or given attribute value of this entity to determine the above/below/equals equation |
 
+For example:
+
+```yaml
+- entity: sensor.node_21_humidity
+  show_icon: true
+  hide_if:
+    conditions:
+      - icon: mdi:car
+        condition: above
+        value: 20
+      - icon: mdi:car-2-plus
+        condition: above
+        value: 30
+      - icon: mdi:car-3-plus
+        condition: below
+        value: 50
+      - icon: mdi:car-arrow-left
+        condition: equals
+        attribute: state
+        value: 35.6      
+      - icon: phu:lift-in-window-open1
+        condition: above
+        entity: sensor.bathroom1_window_sensor_tilt
+        value: 0
+      - condition: above
+        value: 70
+
+```
+
 ### Icon
 
 | Name              | Type          | Default                             | Description                                      |
