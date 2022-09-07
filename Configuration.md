@@ -109,21 +109,16 @@ For example:
   show_icon: true
   hide_if:
     conditions:
-      - icon: mdi:car
-        condition: above
+      - condition: above
         value: 20
-      - icon: mdi:car-2-plus
-        condition: above
+      - condition: above
         value: 30
-      - icon: mdi:car-3-plus
-        condition: below
+      - condition: below
         value: 50
-      - icon: mdi:car-arrow-left
-        condition: equals
+      - condition: equals
         attribute: state
         value: 35.6      
-      - icon: phu:lift-in-window-open1
-        condition: above
+      - condition: above
         entity: sensor.bathroom1_window_sensor_tilt
         value: 0
       - condition: above
