@@ -14,7 +14,6 @@ This card produces an `room-card` and must therefore be configured as an entity 
 | toggle            | bool          | `false`                             | Display a toggle (if supported) instead of state |
 | show_state        | bool          | `true`                              | Set to `false` to hide the main entity           |
 | state_color       | bool          | `false`                             | Enable colored icon when entity is active        |
-| column            | bool          | `false`                             | Show entities in a column instead of a row       |
 | styles            | object        |                                     | Add custom CSS styles to the state element       |
 | format            | string        | _[Formatting](#formatting)_         | Format main state/attribute value                |
 |                   |
