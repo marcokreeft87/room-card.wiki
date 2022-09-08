@@ -106,7 +106,6 @@ For example:
 
 ```yaml
 - entity: sensor.node_21_humidity
-  show_icon: true
   hide_if:
     conditions:
       - condition: above
