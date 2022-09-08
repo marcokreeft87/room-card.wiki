@@ -92,8 +92,6 @@ The `format` option supports the following values:
 ### Hiding
 
 The `hide_if` option can be used to hide an entity if its state or attribute value matches the specified criteria.
-It can be used directly with a string, number or boolean value (i.e. `hide_if: 'off'`), as a list with several values,
-or as an object with one or more of the options listed below.
 
 | Name    | Type     | Description                                                     |
 | ------- | -------- | --------------------------------------------------------------- |
