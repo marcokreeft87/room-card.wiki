@@ -6,7 +6,7 @@
 | hide_title        | bool          | `false`                             | Hide the title                                   |
 | name              | string/bool   | `friendly_name`                     | Override entity friendly name                    |
 | unit              | string/bool   | `unit_of_measurement`               | Override entity unit of measurement              |
-| _[icon](#icon)_              | string        | `icon`                              | Override entity icon or image                    |
+| _[icon](#icon)_   | string        | `icon`                              | Override entity icon or image                    |
 | show_icon         | bool          | `false`                             | Show the icon instead of the text based state    |
 | image             | string        |                                     | Show an image instead of icon                    |
 | toggle            | bool          | `false`                             | Display a toggle (if supported) instead of state |
@@ -14,10 +14,9 @@
 | state_color       | bool          | `false`                             | Enable colored icon when entity is active        |
 | styles            | object        |                                     | Add custom CSS styles to the state element       |
 | format            | string        | _[Formatting](#formatting)_         | Format main state/attribute value                |
-|                   |
 | entities          | list          | _[Entity Objects](#entity-objects)_ | Additional entity IDs or entity object(s)        |
-| info_entities     | list          | _[Entity Objects](#entity-objects)_ | Custom `info_entities` entity                   |
-|                   |
+| rows              | list          | _[Rows](#rows)_                     | Define rows with can contain entities            |
+| info_entities     | list          | _[Entity Objects](#entity-objects)_ | Custom `info_entities` entity                    |
 | tap_action        | object        | _[Actions](#actions)_               | Custom tap action on entity row and state value  |
 | double_tap_action | object        | _[Actions](#actions)_               | Custom double tap action on entity row           |
 
@@ -52,6 +51,34 @@ attribute value instead of the state value. `icon` lets you display an icon inst
 | double_tap_action       | object      | _[Actions](#actions)_       | Custom entity double tap action                                           |
 
 Note that `hold_action` and `double_tap_action` are currently **not** supported on additional entities.
+
+### Rows
+The entities can be divided over multiple rows
+
+```
+rows:
+  - entities:
+      - entity: light.mancave_lamp
+        name: Plafond
+        tap_action:
+          action: toggle
+        hold_action:
+          action: more-info
+  - entities:
+      - entity: light.led_bureau_2
+        name: Bureau
+        show_icon: true
+        icon: mdi:desk
+        tap_action:
+          action: toggle
+      - entity: light.led_monitor
+        name: Kast
+        show_icon: true
+        icon: mdi:wardrobe-outline
+        tap_action:
+          action: toggle
+```
+![image](https://user-images.githubusercontent.com/10223677/189434173-091df96f-cd0b-49ec-b896-9feaae24aa95.png)
 
 ### Actions
 
