@@ -159,7 +159,7 @@ For example:
 
 ### Icon conditions
 
-The `icon` can be customized based on conditions.
+The `icon` can be customized based on conditions. Don't forgot to set show_icon to true if you want to use this feature.
 
 | Name    | Type     | Description                                                     |
 | ------- | -------- | --------------------------------------------------------------- |
