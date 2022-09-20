@@ -209,6 +209,7 @@ For example:
   title: Mancave
   entity: group.mancave_lights
   icon: mdi:lightbulb-outline
+  show_icon: true
   tap_action:
     action: toggle
   entities:
@@ -276,6 +277,7 @@ For example:
   tap_action:
     action: toggle
   icon: mdi:lightbulb-outline
+  show_icon: true
   entities:
     - entity: light.couch
       name: Couch
@@ -328,6 +330,7 @@ For example:
 - type: custom:room-card
   title: Hall
   icon: mdi:wall-sconce-flat
+  show_icon: true
   entity: light.lamp_overloop
   tap_action:
     action: toggle
@@ -342,22 +345,26 @@ For example:
   title: Bedroom
   entity: group.bedroom_lights
   icon: mdi:floor-lamp-outline
+  show_icon: true
   tap_action:
     action: toggle
   entities:
     - entity: light.left
       name: Left
+      show_icon: true
       icon: mdi:floor-lamp-outline
       tap_action:
         action: toggle
     - entity: light.right
       name: Right
+      show_icon: true
       icon: mdi:floor-lamp-outline
       tap_action:
         action: toggle
     - entity: media_player.chromecast
       name: Chromecast
     - entity: media_player.google_home
+      show_icon: true
       icon: mdi:google-home
       name: Google
   cards:
@@ -387,6 +394,7 @@ For example:
   title: Attic + Garden
   entity: light.attic
   icon: mdi:lightbulb-outline
+  show_icon: true
   tap_action:
     action: toggle
   info_entities:
