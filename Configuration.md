@@ -205,6 +205,7 @@ Icons have the possibility for templating, these can be applied to both icon and
 Templates can be given with the following variables:
 
 | Name    | Description                                                     |
+| ------- | --------------------------------------------------------------- |
 | this    | The room-card element itself (warning: don't mess with this     |
 | entity  | The current entity object, if the entity is defined in the card |
 | states  | An object with all the states of all the entities (equivalent to hass.states) |
