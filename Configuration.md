@@ -199,6 +199,39 @@ For example:
           color: green
 
 ```
+### Icon templating
+
+Icons have the possibility for templating, these can be applied to both icon and styles.
+Templates can be given with the following variables:
+
+| Name    | Description                                                     |
+| this    | The room-card element itself (warning: don't mess with this     |
+| entity  | The current entity object, if the entity is defined in the card |
+| states  | An object with all the states of all the entities (equivalent to hass.states) |
+| user    | The user object (equivalent to hass.user)                       |
+| hass    | The complete hass object                                        |
+
+For example:
+
+```
+type: custom:room-card
+entity: sensor.fordpass_ignitionstatus
+icon: mdi:car
+show_icon: true
+info_entities:
+  - entity: sensor.fordpass_fuel
+    show_icon: true
+    icon:
+      template:
+        styles: >
+          if (entity.state >= 70) return 'color: green';  
+          if (entity.state >= 20) return 'color: orange';  
+          else return 'color: orangered';
+        icon: >
+          if (entity.state >= 70) return 'mdi:car';  
+          if (entity.state >= 20) return 'mdi:carplus';  
+          else return 'mdi:carplus2';
+```
 
 ## Examples
 
