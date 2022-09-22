@@ -1,2 +1,2 @@
+* Notification when entity isn't available
 * Animations (https://github.com/marcokreeft87/room-card/discussions/50)
-* Condition templates (https://github.com/marcokreeft87/room-card/discussions/52)
