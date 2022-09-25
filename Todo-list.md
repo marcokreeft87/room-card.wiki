@@ -12,4 +12,5 @@ templates:
   entities:
   - entity: light.lazienka_gorna_1
     name: 1
-    template: tap_action```
+    template: tap_action
+```
