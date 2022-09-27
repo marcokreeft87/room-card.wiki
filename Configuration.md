@@ -19,6 +19,7 @@
 | info_entities     | list          | _[Entity Objects](#entity-objects)_ | Custom `info_entities` entity                    |
 | tap_action        | object        | _[Actions](#actions)_               | Custom tap action on entity row and state value  |
 | double_tap_action | object        | _[Actions](#actions)_               | Custom double tap action on entity row           |
+| templates         | object        | _[Templates](#templates)_           | Templates to apply recurring properties on entity |
 
 ### Entity Objects
 
@@ -232,6 +233,52 @@ info_entities:
           if (entity.state >= 70) return 'mdi:car';  
           if (entity.state >= 20) return 'mdi:carplus';  
           else return 'mdi:carplus2';
+```
+
+### Templates
+
+Templates for entities can be used to reduce duplication in yaml by making a template with recurring properties.
+Templates can be given with all variables that are available to the _[Entities](#entity-objects)_ 
+
+For example:
+
+```
+type: custom:room-card
+title: Hallway
+icon: mdi:door-closed-lock
+show_icon: true
+templates:
+  - name: test_template
+    template:
+      show_icon: true
+      state_color: true
+      icon:
+      template:
+        styles: >
+          if (entity.state >= 70) return 'color: green';  if (entity.state >=
+          20) return 'color: orange';  else return 'color: orangered';
+
+entities:
+  - entity: light.lamp_overloop
+    template: test_template
+    name: Light
+  - entity: binary_sensor.door_window
+    hide_unavailable: true
+    template: test_template
+    name: Motion
+  - entity: camera.front_door
+    template: test_template
+    name: Camera
+  - entity: binary_sensor.front_door_ding
+    name: Door
+    template: test_template
+info_entities:
+  - entity: sensor.node_21_humidity
+    format: precision1
+  - entity: sensor.node_21_air_temperature
+    format: precision1
+    unit: E
+
 ```
 
 ## Examples
