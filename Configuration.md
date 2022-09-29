@@ -55,6 +55,10 @@ Note that `hold_action` and `double_tap_action` are currently **not** supported 
 
 ### Rows
 The entities can be divided over multiple rows
+| Name             | Type        | Default                     | Description                                                        |
+| ---------------- | ----------- | --------------------------- | ------------------------------------------------------------------ |
+| entities         | list        | _[Entity Objects](#entity-objects)_ | Additional entity IDs or entity object(s)                  |
+| hide_if          | object/any  | _[Hiding](#hiding)_         | Hide entity if its value matches specified value or criteria       |
 
 ```
 rows:
@@ -65,6 +69,11 @@ rows:
           action: toggle
         hold_action:
           action: more-info
+    hide_if:
+      conditions:
+        - condition: equals
+          entity: sensor.some_sensor
+          value: true
   - entities:
       - entity: light.led_bureau_2
         name: Bureau
