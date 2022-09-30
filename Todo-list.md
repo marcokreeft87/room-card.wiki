@@ -3,4 +3,4 @@
 * Extend templates to other fields
 * Editor
 * Notification when for example the entities in a row are not given as array 
-* Make margins configurable (https://github.com/marcokreeft87/room-card/issues/76)
+* Make margins and alignment configurable (https://github.com/marcokreeft87/room-card/issues/76)
