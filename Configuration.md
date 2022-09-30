@@ -10,7 +10,7 @@
 | show_icon         | bool          | `false`                             | Show the icon instead of the text based state    |
 | image             | string        |                                     | Show an image instead of icon                    |
 | toggle            | bool          | `false`                             | Display a toggle (if supported) instead of state |
-| show_state        | bool          | `true`                              | Set to `false` to hide the main entity           |
+| show_state        | bool          | `false`                              | Set to `false` to hide the main entity           |
 | state_color       | bool          | `false`                             | Enable colored icon when entity is active        |
 | styles            | object        |                                     | Add custom CSS styles to the state element       |
 | format            | string        | _[Formatting](#formatting)_         | Format main state/attribute value                |
