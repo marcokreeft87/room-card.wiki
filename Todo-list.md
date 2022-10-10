@@ -2,3 +2,4 @@
 * Extend templates to other fields
 * Editor
 * Hide_if for cards
+* Align entities left, center or right
