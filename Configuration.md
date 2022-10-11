@@ -20,7 +20,7 @@
 | tap_action        | object        | _[Actions](#actions)_               | Custom tap action on entity row and state value  |
 | double_tap_action | object        | _[Actions](#actions)_               | Custom double tap action on entity row           |
 | templates         | object        | _[Templates](#templates)_           | Templates to apply recurring properties on entity |
-| cards             | list          | _[Templates](#templates)_           | Show other cards inside room card |
+| cards             | list          | _[Cards](#cards)_           | Show other cards inside room card |
 
 
 ### Entity Objects
