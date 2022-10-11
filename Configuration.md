@@ -20,6 +20,8 @@
 | tap_action        | object        | _[Actions](#actions)_               | Custom tap action on entity row and state value  |
 | double_tap_action | object        | _[Actions](#actions)_               | Custom double tap action on entity row           |
 | templates         | object        | _[Templates](#templates)_           | Templates to apply recurring properties on entity |
+| cards             | list          | _[Templates](#templates)_           | Show other cards inside room card |
+
 
 ### Entity Objects
 
@@ -287,6 +289,34 @@ info_entities:
   - entity: sensor.node_21_air_temperature
     format: precision1
     unit: E
+
+```
+
+## Cards
+
+Other cards can be displayed inside Room Card. The cards can also be _[hidden](#hiding)_  conditionally.
+
+```
+type: custom:room-card
+title: Mancave
+entity: light.mancave_lampen
+icon: mdi:floor-lamp-outline
+show_icon: true
+tap_action:
+  action: toggle
+cards:
+  - type: custom:simple-thermostat
+    entity: climate.radiator_mancave
+    name: Radiator
+    title: Mancave
+    layout:
+      step: row
+    control: false
+    header: false
+    hide_if:
+      conditions:
+        - condition: equals
+          value: 'off'
 
 ```
 
