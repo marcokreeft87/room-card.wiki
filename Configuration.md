@@ -21,7 +21,7 @@
 | double_tap_action | object        | _[Actions](#actions)_               | Custom double tap action on entity row           |
 | templates         | object        | _[Templates](#templates)_           | Templates to apply recurring properties on entity |
 | cards             | list          | _[Cards](#cards)_           | Show other cards inside room card |
-| content_alignment | string        | left                        | Set the alignment for the entities row (left, center or right) |
+| content_alignment | string        | `left`                        | Set the alignment for the entities row (left, center or right) |
 
 
 ### Entity Objects
