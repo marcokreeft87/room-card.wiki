@@ -3,5 +3,5 @@
 - [ ] Extend templates to other fields
 - [ ] Editor
 - [x] Hide_if for cards
-- [ ] Align entities left, center or right
-- [ ] Content aligment per row (https://github.com/marcokreeft87/room-card/issues/88)
+- [x] Align entities left, center or right
+- [x] Content aligment per row (https://github.com/marcokreeft87/room-card/issues/88)
