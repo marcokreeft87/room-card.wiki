@@ -3,14 +3,15 @@
 | type              | string        | **Required**                        | `custom:room-card`                     |
 | entity            | string        | **Required**                        | Entity ID (`domain.my_entity_id`)                |
 | attribute         | string        |                                     | Show an attribute instead of the state value     |
-| hide_title        | bool          | `false`                             | Hide the title                                   |
+| hide_title        | bool          | `false`                             | Hide the title                               |
+| title             | string / _[template](#templating)_           |                             | The title of the card                                   |
 | name              | string/bool   | `friendly_name`                     | Override entity friendly name                    |
 | unit              | string/bool   | `unit_of_measurement`               | Override entity unit of measurement              |
 | _[icon](#icon)_   | string        | `icon`                              | Override entity icon or image                    |
 | show_icon         | bool          | `false`                             | Show the icon instead of the text based state    |
 | image             | string        |                                     | Show an image instead of icon                    |
 | toggle            | bool          | `false`                             | Display a toggle (if supported) instead of state |
-| show_state        | bool          | `false`                              | Set to `false` to hide the main entity           |
+| show_state        | bool          | `false`                             | Set to `false` to hide the main entity state     |
 | state_color       | bool          | `false`                             | Enable colored icon when entity is active        |
 | styles            | object / _[template](#templating)_        |                                     | Add custom CSS styles to the state element       |
 | format            | string        | _[Formatting](#formatting)_         | Format main state/attribute value                |
@@ -38,7 +39,7 @@ attribute value instead of the state value. `icon` lets you display an icon inst
 | ---------------- | ----------- | --------------------------- | ------------------------------------------------------------------ |
 | entity           | string      |                             | A valid entity_id (or skip to use main entity)                     |
 | attribute        | string      |                             | A valid attribute key for the entity                               |
-| name             | string/bool | `friendly_name`             | Override entity friendly name (or `false` to hide)                 |
+| name             | string/bool/ _[template](#templating)_ | `friendly_name`             | Override entity friendly name (or `false` to hide)                 |
 | show_name        | bool        | `true`                      | Show or hide name of the entity above the icon                     |
 | unit             | string/bool | `unit_of_measurement`       | Override entity unit of measurement (or `false` to hide)           |
 | toggle           | bool        | `false`                     | Display a toggle if supported by domain                            |
