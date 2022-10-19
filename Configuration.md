@@ -212,6 +212,30 @@ For example:
           color: green
 
 ```
+### Templating
+
+Room card the possibility for templating, these can be applied to icon (also has its own _[templating](#icon-templating)_), styles
+Templates can be given with the following variables:
+
+| Name    | Description                                                     |
+| ------- | --------------------------------------------------------------- |
+| this    | The room-card element itself (warning: don't mess with this     |
+| entity  | The current entity object, if the entity is defined in the card |
+| states  | An object with all the states of all the entities (equivalent to hass.states) |
+| user    | The user object (equivalent to hass.user)                       |
+| hass    | The complete hass object                                        |
+
+Styles templating example:
+```
+type: custom:room-card
+title: Template Style
+entity: switch.entity_switch
+styles:
+  template: >
+    if (entity.state == 'off') return 'background-image: url(some url to a picture)';
+    else return 'background-image: url(some url to a picture)';
+```
+
 ### Icon templating
 
 Icons have the possibility for templating, these can be applied to both icon and styles.
