@@ -50,7 +50,7 @@ attribute value instead of the state value. `icon` lets you display an icon inst
 | state_color      | bool        | `false`                     | Enable colored icon when entity is active                          |
 | hide_unavailable | bool        | `false`                     | Hide entity if unavailable or not found                            |
 | hide_if          | object/any  | _[Hiding](#hiding)_         | Hide entity if its value matches specified value or criteria       |
-| styles           | object      |                             | Add custom CSS styles to the entity element                        |
+| styles           | object / _[template](#templating)_     |                             | Add custom CSS styles to the entity element                        |
 | format           | string      | _[Formatting](#formatting)_ | Format entity value                                                |
 | tap_action       | object      | _[Actions](#actions)_       | Custom entity tap action                                           |
 | double_tap_action       | object      | _[Actions](#actions)_       | Custom entity double tap action                                           |
