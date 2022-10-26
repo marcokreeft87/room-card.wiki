@@ -362,8 +362,10 @@ cards:
     - entity: light.mancave
       name: Ceiling
       hide_if:
-        entity: sensor.light_unavailable
-        state: true
+        conditions:
+          - condition: equals
+            entity: sensor.light_unavailable
+            value: true
       tap_action:
         action: toggle
     - entity: light.desk
@@ -389,8 +391,10 @@ cards:
     - entity: binary_sensor.motion_sensor
       show_icon: true
       hide_if:
-        entity: sensor.motion_sensor_unavailable
-        state: true
+        conditions:
+          - condition: equals
+            entity: sensor.motion_sensor_unavailable
+            value: true
     - entity: binary_sensor.window
       show_icon: true
       icon:
