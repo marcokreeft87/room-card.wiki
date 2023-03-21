@@ -14,6 +14,7 @@
 | show_state        | bool          | `false`                             | Set to `false` to hide the main entity state     |
 | state_color       | bool          | `false`                             | Enable colored icon when entity is active        |
 | styles            | object / _[template](#templating)_        |                                     | Add custom CSS styles to the state element       |
+| card_styles       | object / _[template](#templating)_        |                                     | Add custom CSS styles to the card       |
 | format            | string        | _[Formatting](#formatting)_         | Format main state/attribute value                |
 | entities          | list          | _[Entity Objects](#entity-objects)_ | Additional entity IDs or entity object(s)        |
 | rows              | list          | _[Rows](#rows)_                     | Define rows with can contain entities            |
